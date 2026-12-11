@@ -1,0 +1,15 @@
+{
+  "name": "HUD Kit",
+  "id": "hud-kit-local",
+  "api": "1.0.0",
+  "main": "dist/code.js",
+  "ui": "dist/ui.html",
+  "editorType": ["figma"],
+  "documentAccess": "dynamic-page",
+  "networkAccess": { "allowedDomains": ["none"] },
+  "menu": [
+    { "name": "Open panel", "command": "panel" },
+    { "name": "Create or update variables", "command": "variables" },
+    { "name": "Build components", "command": "components" }
+  ]
+}

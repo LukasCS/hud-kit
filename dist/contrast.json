@@ -1,0 +1,92 @@
+[
+  {
+    "theme": "Cyan",
+    "token": "hud.accent",
+    "ratio": 8.15
+  },
+  {
+    "theme": "Cyan",
+    "token": "hud.accent-strong",
+    "ratio": 10.44
+  },
+  {
+    "theme": "Cyan",
+    "token": "hud.text",
+    "ratio": 14.16
+  },
+  {
+    "theme": "Cyan",
+    "token": "hud.text-dim",
+    "ratio": 9.36
+  },
+  {
+    "theme": "Cyan",
+    "token": "hud.danger",
+    "ratio": 4.79
+  },
+  {
+    "theme": "Cyan",
+    "token": "hud.warning",
+    "ratio": 7.73
+  },
+  {
+    "theme": "Cyan",
+    "token": "hud.ok",
+    "ratio": 8.78
+  },
+  {
+    "theme": "Cyan",
+    "token": "hud.disabled-text",
+    "ratio": 4.49
+  },
+  {
+    "theme": "Cyan",
+    "token": "hud.text-on-accent on hud.accent",
+    "ratio": 11.13
+  },
+  {
+    "theme": "Amber",
+    "token": "hud.accent",
+    "ratio": 7.73
+  },
+  {
+    "theme": "Amber",
+    "token": "hud.accent-strong",
+    "ratio": 9.82
+  },
+  {
+    "theme": "Amber",
+    "token": "hud.text",
+    "ratio": 14.16
+  },
+  {
+    "theme": "Amber",
+    "token": "hud.text-dim",
+    "ratio": 9.36
+  },
+  {
+    "theme": "Amber",
+    "token": "hud.danger",
+    "ratio": 4.79
+  },
+  {
+    "theme": "Amber",
+    "token": "hud.warning",
+    "ratio": 12.61
+  },
+  {
+    "theme": "Amber",
+    "token": "hud.ok",
+    "ratio": 8.78
+  },
+  {
+    "theme": "Amber",
+    "token": "hud.disabled-text",
+    "ratio": 4.49
+  },
+  {
+    "theme": "Amber",
+    "token": "hud.text-on-accent on hud.accent",
+    "ratio": 10.56
+  }
+]

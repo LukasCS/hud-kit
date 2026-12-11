@@ -1,0 +1,20 @@
+{
+  "hud": {
+    "$type": "color",
+    "accent":         { "$value": "{color.cyan.500}", "$description": "Main HUD color: bars, outlines, active states" },
+    "accent-strong":  { "$value": "{color.cyan.300}", "$description": "Highlights and hover" },
+    "accent-dim":     { "$value": "{color.cyan.700}", "$description": "Inactive parts, empty bar segments" },
+    "accent-deep":    { "$value": "{color.cyan.900}", "$description": "Track behind bars" },
+    "surface":        { "$value": "{color.glass.dark}", "$description": "Panels over the game view" },
+    "surface-solid":  { "$value": "{color.slate.950}", "$description": "Opaque panels" },
+    "outline":        { "$value": "{color.cyan.700}" },
+    "text":           { "$value": "{color.slate.0}" },
+    "text-dim":       { "$value": "{color.slate.200}" },
+    "text-on-accent": { "$value": "{color.slate.950}" },
+    "danger":         { "$value": "{color.red.500}" },
+    "warning":        { "$value": "{color.amber.500}" },
+    "ok":             { "$value": "{color.green.500}" },
+    "disabled":       { "$value": "{color.slate.700}" },
+    "disabled-text":  { "$value": "{color.slate.400}" }
+  }
+}

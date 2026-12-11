@@ -1,0 +1,41 @@
+{
+  "color": {
+    "$type": "color",
+    "cyan":  { "100": { "$value": "#ccfbff" }, "300": { "$value": "#67f0ff" }, "500": { "$value": "#00d8f0" }, "700": { "$value": "#00869a" }, "900": { "$value": "#063a44" } },
+    "amber": { "100": { "$value": "#fff1cc" }, "300": { "$value": "#ffd166" }, "500": { "$value": "#ffb000" }, "700": { "$value": "#a86a00" }, "900": { "$value": "#3d2600" } },
+    "red":   { "300": { "$value": "#ff8a8a" }, "500": { "$value": "#ff5f6d" }, "700": { "$value": "#a3122a" } },
+    "green": { "300": { "$value": "#8affc1" }, "500": { "$value": "#2ee88a" }, "700": { "$value": "#118a4c" } },
+    "slate": { "0": { "$value": "#ffffff" }, "200": { "$value": "#c9d3e0" }, "400": { "$value": "#8592a6" }, "700": { "$value": "#2a3342" }, "850": { "$value": "#161c26" }, "950": { "$value": "#0a0e14" } },
+    "glass": { "dark": { "$value": "#0a0e14e0" } }
+  },
+  "space": {
+    "$type": "dimension",
+    "1": { "$value": "4px" }, "2": { "$value": "8px" }, "3": { "$value": "12px" }, "4": { "$value": "16px" }, "6": { "$value": "24px" }
+  },
+  "radius": {
+    "$type": "dimension",
+    "none": { "$value": "0px" }, "sm": { "$value": "2px" }, "md": { "$value": "4px" }, "round": { "$value": "999px" }
+  },
+  "stroke": {
+    "$type": "dimension",
+    "thin": { "$value": "1px" }, "thick": { "$value": "2px" }
+  },
+  "font": {
+    "family": {
+      "$type": "fontFamily",
+      "label": { "$value": "Inter" }, "value": { "$value": "Roboto Mono" }
+    },
+    "weight": {
+      "$type": "fontWeight",
+      "regular": { "$value": 400 }, "bold": { "$value": 700 }
+    },
+    "size": {
+      "$type": "dimension",
+      "xs": { "$value": "10px" }, "sm": { "$value": "12px" }, "md": { "$value": "14px" }, "lg": { "$value": "18px" }, "xl": { "$value": "28px" }
+    }
+  },
+  "motion": {
+    "$type": "duration",
+    "fast": { "$value": "120ms" }, "slow": { "$value": "400ms" }
+  }
+}

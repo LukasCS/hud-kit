@@ -1,0 +1,82 @@
+/* Generated from tokens/ by scripts/build.mjs. */
+:root {
+  --color-cyan-100: #ccfbff;
+  --color-cyan-300: #67f0ff;
+  --color-cyan-500: #00d8f0;
+  --color-cyan-700: #00869a;
+  --color-cyan-900: #063a44;
+  --color-amber-100: #fff1cc;
+  --color-amber-300: #ffd166;
+  --color-amber-500: #ffb000;
+  --color-amber-700: #a86a00;
+  --color-amber-900: #3d2600;
+  --color-red-300: #ff8a8a;
+  --color-red-500: #ff5f6d;
+  --color-red-700: #a3122a;
+  --color-green-300: #8affc1;
+  --color-green-500: #2ee88a;
+  --color-green-700: #118a4c;
+  --color-slate-0: #ffffff;
+  --color-slate-200: #c9d3e0;
+  --color-slate-400: #8592a6;
+  --color-slate-700: #2a3342;
+  --color-slate-850: #161c26;
+  --color-slate-950: #0a0e14;
+  --color-glass-dark: #0a0e14e0;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --radius-none: 0px;
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-round: 999px;
+  --stroke-thin: 1px;
+  --stroke-thick: 2px;
+  --font-family-label: "Inter";
+  --font-family-value: "Roboto Mono";
+  --font-weight-regular: 400;
+  --font-weight-bold: 700;
+  --font-size-xs: 10px;
+  --font-size-sm: 12px;
+  --font-size-md: 14px;
+  --font-size-lg: 18px;
+  --font-size-xl: 28px;
+  --motion-fast: 120ms;
+  --motion-slow: 400ms;
+}
+:root, [data-theme="cyan"] {
+  --hud-accent: var(--color-cyan-500);
+  --hud-accent-strong: var(--color-cyan-300);
+  --hud-accent-dim: var(--color-cyan-700);
+  --hud-accent-deep: var(--color-cyan-900);
+  --hud-surface: var(--color-glass-dark);
+  --hud-surface-solid: var(--color-slate-950);
+  --hud-outline: var(--color-cyan-700);
+  --hud-text: var(--color-slate-0);
+  --hud-text-dim: var(--color-slate-200);
+  --hud-text-on-accent: var(--color-slate-950);
+  --hud-danger: var(--color-red-500);
+  --hud-warning: var(--color-amber-500);
+  --hud-ok: var(--color-green-500);
+  --hud-disabled: var(--color-slate-700);
+  --hud-disabled-text: var(--color-slate-400);
+}
+[data-theme="amber"] {
+  --hud-accent: var(--color-amber-500);
+  --hud-accent-strong: var(--color-amber-300);
+  --hud-accent-dim: var(--color-amber-700);
+  --hud-accent-deep: var(--color-amber-900);
+  --hud-surface: var(--color-glass-dark);
+  --hud-surface-solid: var(--color-slate-950);
+  --hud-outline: var(--color-amber-700);
+  --hud-text: var(--color-slate-0);
+  --hud-text-dim: var(--color-slate-200);
+  --hud-text-on-accent: var(--color-slate-950);
+  --hud-danger: var(--color-red-500);
+  --hud-warning: var(--color-amber-100);
+  --hud-ok: var(--color-green-500);
+  --hud-disabled: var(--color-slate-700);
+  --hud-disabled-text: var(--color-slate-400);
+}
