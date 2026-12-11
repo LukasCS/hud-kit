@@ -97,6 +97,13 @@ the asynchronous Figma APIs.
 The stand-in is not Figma. The plugin has not been run in the real Figma app yet, so real Figma
 may still differ in ways the stand-in does not model.
 
+`python scripts/see_it_run.py` (Docker, Playwright, Chrome) runs `scripts/check.sh` in `node:24-bookworm-slim`,
+checks that the build gives back exactly the committed `dist/`, `docs/` and `site/`, and opens the page in Chrome:
+all 8 components in 32 variants are drawn, the Amber button switches every themed color (`--hud-accent` from
+`#00d8f0` to `#ffb000`) and Cyan switches it back. 6 of 6 on a laptop on 2026-12-11; the page is published at
+https://lukascs.github.io/hud-kit/. Running the plugin in Figma needs the Figma desktop app and an account, which
+that laptop does not have yet.
+
 ## Files
 
 ```
