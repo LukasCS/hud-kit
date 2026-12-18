@@ -1,5 +1,6 @@
 // Builds everything from the token files and the component data:
 //   dist/code.js, dist/ui.html   the Figma plugin
+//   dist/penpot/, site/penpot/   the Penpot plugin (manifest.json, plugin.js, ui.html, icon.svg)
 //   dist/tokens.css              CSS variables (core + one block per theme)
 //   dist/tokens.resolved.json    every token with its final value, per theme
 //   docs/hud-kit-<theme>.svg     component sheets with concrete colors
@@ -77,6 +78,15 @@ await build({
   outfile: path.join(root, "dist/code.js"), logLevel: "warning", legalComments: "none",
 });
 fs.copyFileSync(path.join(root, "src/plugin/ui.html"), path.join(root, "dist/ui.html"));
+
+// Penpot plugin: the same files in dist/penpot and in site/penpot, so it installs from the Pages site too
+await build({
+  entryPoints: [path.join(root, "penpot/src/plugin.ts")], bundle: true, format: "iife", target: "es2020",
+  outfile: path.join(root, "dist/penpot/plugin.js"), logLevel: "warning", legalComments: "none",
+});
+for (const f of ["manifest.json", "ui.html", "icon.svg"]) fs.copyFileSync(path.join(root, "penpot", f), path.join(root, "dist/penpot", f));
+fs.mkdirSync(path.join(root, "site/penpot"), { recursive: true });
+for (const f of fs.readdirSync(path.join(root, "dist/penpot"))) fs.copyFileSync(path.join(root, "dist/penpot", f), path.join(root, "site/penpot", f));
 
 // Docs and site
 for (const th of set.themes) out(`docs/hud-kit-${th.name.toLowerCase()}.svg`, renderSheet(resolvedLook(set, th.name), `HUD Kit / ${th.name}`));

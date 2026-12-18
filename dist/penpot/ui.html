@@ -1,0 +1,56 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>HUD Kit</title>
+<style>
+  body { font: 12px/1.4 system-ui, sans-serif; margin: 0; padding: 12px; color: #1f1f1f; background: #fff; }
+  body.dark { color: #e8e9ea; background: #18181a; }
+  h1 { font-size: 13px; margin: 0 0 4px; }
+  p { margin: 0 0 12px; opacity: .75; }
+  button { display: block; width: 100%; margin: 0 0 8px; padding: 8px; border-radius: 6px; border: 1px solid #8884;
+           background: transparent; color: inherit; font: inherit; cursor: pointer; text-align: left; }
+  button.primary { background: #6911d4; color: #fff; border-color: transparent; }
+  .row { display: flex; gap: 8px; } .row button { text-align: center; }
+  #status { min-height: 32px; margin: 8px 0; } #status.error { color: #e5484d; }
+  pre#log { height: 150px; overflow: auto; margin: 0 0 8px; padding: 6px; border: 1px solid #8884; border-radius: 6px;
+            font: 10px/1.35 ui-monospace, monospace; white-space: pre-wrap; }
+  select, textarea { width: 100%; box-sizing: border-box; font: 11px/1.3 ui-monospace, monospace; background: transparent; color: inherit; }
+  textarea { height: 120px; } .hidden { display: none; }
+</style>
+</head>
+<body>
+<h1>HUD Kit</h1>
+<p>Game HUD tokens and components. Token themes: Cyan and Amber.</p>
+<button id="tokens">Create or update tokens and typographies</button>
+<button id="components" class="primary">Build components</button>
+<div class="row"><button id="cyan">Theme Cyan</button><button id="amber">Theme Amber</button></div>
+<button id="check">Check the file against the token files</button>
+<button id="export">Export tokens as token files</button>
+<div id="status"></div>
+<pre id="log"></pre>
+<div id="out" class="hidden"><select id="file"></select><textarea id="json" readonly></textarea></div>
+<script>
+  const $ = (id) => document.getElementById(id);
+  const theme = new URLSearchParams(location.search).get("theme") || new URLSearchParams(location.hash.split("?")[1] || "").get("theme");
+  if (theme === "dark") document.body.classList.add("dark");
+  const send = (msg) => { $("status").textContent = "Working..."; $("status").className = ""; parent.postMessage(msg, "*"); };
+  for (const type of ["tokens", "components", "check", "export"]) $(type).onclick = () => send({ type });
+  $("cyan").onclick = () => send({ type: "theme", name: "Cyan" });
+  $("amber").onclick = () => send({ type: "theme", name: "Amber" });
+  let files = {};
+  $("file").onchange = () => { $("json").value = JSON.stringify(files[$("file").value], null, 2) + "\n"; };
+  window.addEventListener("message", (event) => {
+    const msg = event.data;
+    if (!msg || typeof msg !== "object") return;
+    if (msg.type === "log") { $("log").textContent += msg.line + "\n"; $("log").scrollTop = $("log").scrollHeight; }
+    if (msg.type === "status") { $("status").textContent = msg.text; $("status").className = msg.error ? "error" : ""; }
+    if (msg.type === "exported") {
+      files = msg.files; $("file").textContent = "";
+      for (const name of Object.keys(files)) { const o = document.createElement("option"); o.value = o.textContent = name; $("file").appendChild(o); }
+      $("out").classList.remove("hidden"); $("file").onchange();
+    }
+  });
+</script>
+</body>
+</html>

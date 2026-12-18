@@ -1,0 +1,8 @@
+{
+  "name": "HUD Kit",
+  "description": "Game HUD design tokens, typographies and components with variants, built from the HUD Kit token files.",
+  "code": "plugin.js",
+  "icon": "icon.svg",
+  "permissions": ["content:read", "content:write", "library:read", "library:write"],
+  "version": 2
+}
