@@ -354,9 +354,9 @@ def record(log, shots, shot_t, started, browser, version, seconds):
     out = ROOT / "site" / "penpot-run"
     out.mkdir(parents=True, exist_ok=True)
     (ROOT / "shots").mkdir(exist_ok=True)
-    for k, png in shots.items():
-        (out / f"{k}.png").write_bytes(png)
-        (ROOT / "shots" / f"penpot-{k}.png").write_bytes(png)
+    for i, k in enumerate(sorted(shots), 1):
+        (out / f"{k}.png").write_bytes(shots[k])
+        (ROOT / "shots" / f"hud-kit-{i}.png").write_bytes(shots[k])
     run = {
         "date": started.strftime("%Y-%m-%d"), "started_utc": started.isoformat(timespec="seconds"), "seconds": round(seconds),
         "penpot": version, "browser": browser,

@@ -1,0 +1,26 @@
+  {
+    slug: 'hud-kit',
+    row: 46,
+    skill: 'Figma',
+    name: 'HUD Kit',
+    tagline: 'A game HUD design system: design tokens, 8 components and plugins that build them in Figma and in Penpot.',
+    summary: [
+      'Design tokens in the W3C format (a core set and two themes, Cyan and Amber) and 8 HUD components with 32 variants, kept as data. A Figma plugin and a Penpot plugin read the same data and build token variables or token sets, themes, text styles or typographies, and the components with every layer bound to its tokens.',
+      'The Penpot plugin has run in Penpot 2.20.0, self-hosted in Docker with no account anywhere; that run was recorded and is played back on the page. The Figma plugin is tested against a Figma stand-in and has not run in Figma yet, because Figma needs a login.',
+    ],
+    kinds: ['tool'],
+    stack: ['TypeScript', 'Penpot plugin API', 'Figma plugin API', 'Design tokens (DTCG)', 'Docker', 'Playwright'],
+    live: { url: 'https://lukascs.github.io/hud-kit/penpot-run/', label: 'Watch the recorded Penpot run', embed: true, recorded: true },
+    checks: [
+      '50 tests: 27 for the Figma plugin against a Figma stand-in (unchanged) and 23 for the Penpot plugin against a Penpot stand-in, with strict type checks against both apps\' own plugin typings.',
+      'Recorded run in Penpot 2.20.0 on 2026-12-18: 13 of 13 checks; 74 tokens, 9 typographies, 8 components with 32 variants and 380 token bindings; the theme switch recolors the canvas; export gives back all 73 tokens.',
+      'Not run yet: the Figma plugin in Figma (needs a login), the Penpot run on Windows 11.',
+    ],
+    shots: [
+      { file: 'hud-kit-1', alt: 'The HUD Kit page in the local Penpot after the plugin ran: 8 components with their variants and a preview board, theme Cyan.' },
+      { file: 'hud-kit-2', alt: 'The Health Bar component in Penpot, 4 variants, every layer bound to tokens. Theme Cyan.' },
+      { file: 'hud-kit-3', alt: 'The same component after the plugin switched the token theme to Amber.' },
+      { file: 'hud-kit-4', alt: 'Penpot\'s Tokens panel with theme HUD / Amber active and the color tokens the plugin made.' },
+      { file: 'hud-kit-5', alt: 'The plugin panel after a page reload: its check read the file back and passed 6 of 6.' },
+    ],
+  },
