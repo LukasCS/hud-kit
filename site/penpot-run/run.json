@@ -1,0 +1,299 @@
+{
+ "date": "2026-12-18",
+ "started_utc": "2026-12-18T17:26:47+00:00",
+ "seconds": 119,
+ "penpot": "2.20.0",
+ "browser": "Chromium 151.0.7922.34",
+ "checks": [
+  {
+   "ok": true,
+   "name": "penpot starts",
+   "detail": "http://localhost:9001 answers after 5 s (Penpot in Docker from tools/penpot/compose.yaml)"
+  },
+  {
+   "ok": true,
+   "name": "local user and new file",
+   "detail": "user designer@localhost.test inside the local Penpot, file \"HUD Kit 2026-12-18 17:26 UTC\""
+  },
+  {
+   "ok": true,
+   "name": "plugin installed and opened",
+   "detail": "through Penpot's plugin manager, permissions content and library read and write"
+  },
+  {
+   "ok": true,
+   "name": "tokens",
+   "detail": "Tokens ready: 74 created, 0 updated, 0 unchanged; themes Cyan and Amber, Cyan active; 9 typographies. No Penpot token type for: motion.fast, motion.slow."
+  },
+  {
+   "ok": true,
+   "name": "tokens again changes nothing",
+   "detail": "Tokens ready: 0 created, 0 updated, 74 unchanged; themes Cyan and Amber, Cyan active; 9 typographies. No Penpot token type for: motion.fast, motion.slow."
+  },
+  {
+   "ok": true,
+   "name": "components",
+   "detail": "Built 8 components with 32 variants (125 layers) on the HUD Kit page, and a preview."
+  },
+  {
+   "ok": true,
+   "name": "building again replaces the first build",
+   "detail": "Built 8 components with 32 variants (125 layers) on the HUD Kit page, and a preview."
+  },
+  {
+   "ok": true,
+   "name": "check inside Penpot",
+   "detail": "Check: 6 of 6 passed."
+  },
+  {
+   "ok": true,
+   "name": "theme Amber",
+   "detail": "Theme Amber is active."
+  },
+  {
+   "ok": true,
+   "name": "the canvas changes color with the theme",
+   "detail": "pixels of the accent color on the canvas: Cyan theme 1196 #00d8f0 and 273 #ffb000, Amber theme 0 #00d8f0 and 1195 #ffb000"
+  },
+  {
+   "ok": true,
+   "name": "theme Cyan",
+   "detail": "Theme Cyan is active."
+  },
+  {
+   "ok": true,
+   "name": "export gives back the token files",
+   "detail": "73 tokens in 3 files match type, value, reference and description (durations left out)"
+  },
+  {
+   "ok": true,
+   "name": "after a reload the file still passes the check",
+   "detail": "Check: 6 of 6 passed."
+  }
+ ],
+ "log": [
+  {
+   "t": 42.94,
+   "line": "Penpot 2.20.0, HUD Kit with 8 components."
+  },
+  {
+   "t": 43.06,
+   "line": "Command: tokens"
+  },
+  {
+   "t": 44.78,
+   "line": "Tokens ready: 74 created, 0 updated, 0 unchanged; themes Cyan and Amber, Cyan active; 9 typographies. No Penpot token type for: motion.fast, motion.slow. (1699 ms)"
+  },
+  {
+   "t": 45.22,
+   "line": "Command: tokens"
+  },
+  {
+   "t": 46.12,
+   "line": "Tokens ready: 0 created, 0 updated, 74 unchanged; themes Cyan and Amber, Cyan active; 9 typographies. No Penpot token type for: motion.fast, motion.slow. (1198 ms)"
+  },
+  {
+   "t": 46.76,
+   "line": "Command: components"
+  },
+  {
+   "t": 49.22,
+   "line": "Health Bar: 4 variants, properties State."
+  },
+  {
+   "t": 49.79,
+   "line": "Ammo Counter: 3 variants, properties State."
+  },
+  {
+   "t": 50.38,
+   "line": "Ability Slot: 3 variants, properties State."
+  },
+  {
+   "t": 50.88,
+   "line": "Crosshair: 6 variants, properties Style, State."
+  },
+  {
+   "t": 51.17,
+   "line": "Objective Marker: 2 variants, properties Type."
+  },
+  {
+   "t": 51.69,
+   "line": "Notification: 3 variants, properties Kind."
+  },
+  {
+   "t": 52.66,
+   "line": "Button: 9 variants, properties Variant, State."
+  },
+  {
+   "t": 53.26,
+   "line": "Minimap: 2 variants, properties Zoom."
+  },
+  {
+   "t": 54.26,
+   "line": "Built 8 components with 32 variants (125 layers) on the HUD Kit page, and a preview. (7795 ms)"
+  },
+  {
+   "t": 64.44,
+   "line": "Command: components"
+  },
+  {
+   "t": 65.87,
+   "line": "Removed 9 boards of an earlier build."
+  },
+  {
+   "t": 67.13,
+   "line": "Health Bar: 4 variants, properties State."
+  },
+  {
+   "t": 67.79,
+   "line": "Ammo Counter: 3 variants, properties State."
+  },
+  {
+   "t": 68.47,
+   "line": "Ability Slot: 3 variants, properties State."
+  },
+  {
+   "t": 69.12,
+   "line": "Crosshair: 6 variants, properties Style, State."
+  },
+  {
+   "t": 69.48,
+   "line": "Objective Marker: 2 variants, properties Type."
+  },
+  {
+   "t": 70.13,
+   "line": "Notification: 3 variants, properties Kind."
+  },
+  {
+   "t": 71.31,
+   "line": "Button: 9 variants, properties Variant, State."
+  },
+  {
+   "t": 72.02,
+   "line": "Minimap: 2 variants, properties Zoom."
+  },
+  {
+   "t": 72.98,
+   "line": "Built 8 components with 32 variants (125 layers) on the HUD Kit page, and a preview. (8546 ms)"
+  },
+  {
+   "t": 81.85,
+   "line": "Command: check"
+  },
+  {
+   "t": 83.0,
+   "line": "PASS token sets: 4 sets, 74 tokens, values as in the token files (2 durations have no Penpot type)"
+  },
+  {
+   "t": 83.0,
+   "line": "PASS themes: Cyan and Amber in group HUD"
+  },
+  {
+   "t": 83.0,
+   "line": "PASS typographies: 9 typographies with the right font, weight and size"
+  },
+  {
+   "t": 83.0,
+   "line": "PASS components: 8 components, 32 variants, 125 layers, 380 token bindings as in the component data"
+  },
+  {
+   "t": 83.0,
+   "line": "PASS glow: the glow shadow token is on Button Primary Default and Primary Hover"
+  },
+  {
+   "t": 83.0,
+   "line": "PASS preview: one preview board with an instance of each of the 8 components"
+  },
+  {
+   "t": 83.0,
+   "line": "Check: 6 of 6 passed. (1145 ms)"
+  },
+  {
+   "t": 90.36,
+   "line": "Command: theme Amber"
+  },
+  {
+   "t": 90.39,
+   "line": "Theme Amber is active. (30 ms)"
+  },
+  {
+   "t": 101.36,
+   "line": "Command: theme Cyan"
+  },
+  {
+   "t": 101.38,
+   "line": "Theme Cyan is active. (25 ms)"
+  },
+  {
+   "t": 104.06,
+   "line": "Command: export"
+  },
+  {
+   "t": 104.1,
+   "line": "Tokens exported. (49 ms)"
+  },
+  {
+   "t": 113.92,
+   "line": "Penpot 2.20.0, HUD Kit with 8 components."
+  },
+  {
+   "t": 114.06,
+   "line": "Command: check"
+  },
+  {
+   "t": 115.27,
+   "line": "PASS token sets: 4 sets, 74 tokens, values as in the token files (2 durations have no Penpot type)"
+  },
+  {
+   "t": 115.27,
+   "line": "PASS themes: Cyan and Amber in group HUD"
+  },
+  {
+   "t": 115.27,
+   "line": "PASS typographies: 9 typographies with the right font, weight and size"
+  },
+  {
+   "t": 115.27,
+   "line": "PASS components: 8 components, 32 variants, 125 layers, 380 token bindings as in the component data"
+  },
+  {
+   "t": 115.28,
+   "line": "PASS glow: the glow shadow token is on Button Primary Default and Primary Hover"
+  },
+  {
+   "t": 115.28,
+   "line": "PASS preview: one preview board with an instance of each of the 8 components"
+  },
+  {
+   "t": 115.28,
+   "line": "Check: 6 of 6 passed. (1215 ms)"
+  }
+ ],
+ "shots": [
+  {
+   "file": "01-overview-cyan.png",
+   "t": 86.68,
+   "caption": "The HUD Kit page in the local Penpot after the plugin ran: 8 components with their variants and the Preview board, theme Cyan."
+  },
+  {
+   "file": "02-detail-cyan.png",
+   "t": 90.23,
+   "caption": "The Health Bar component, 4 variants, every layer bound to tokens. Theme Cyan."
+  },
+  {
+   "file": "03-detail-amber.png",
+   "t": 96.48,
+   "caption": "The same component after the plugin switched the theme to Amber: the accent color comes from the token theme."
+  },
+  {
+   "file": "04-tokens-amber.png",
+   "t": 101.14,
+   "caption": "Penpot's Tokens panel with theme HUD / Amber active, and the color tokens of the set HUD/Core that the plugin made."
+  },
+  {
+   "file": "05-plugin-log.png",
+   "t": 118.8,
+   "caption": "After reloading the page, the plugin's own check reads the file back: 6 of 6 checks pass."
+  }
+ ]
+}

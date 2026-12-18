@@ -114,6 +114,7 @@ table { border-collapse: collapse; width: 100%; font-size: 13px; }
 td, th { text-align: left; padding: 6px 8px; border-bottom: 1px solid #222b38; vertical-align: middle; }
 .sw { display: inline-block; width: 14px; height: 14px; border-radius: 3px; margin-right: 6px; vertical-align: -2px; border: 1px solid #ffffff33; }
 p.note { color: #8592a6; }
+a { color: var(--hud-accent); }
 </style>
 </head>
 <body>
@@ -124,7 +125,7 @@ p.note { color: #8592a6; }
   </div>
 </header>
 <main>
-<p class="note">A game HUD design system: ${set.core.size} core tokens, ${set.themes[0].tokens.size} theme tokens in ${set.themes.length} themes, ${COMPONENTS.length} components with ${COMPONENTS.reduce((n, d) => n + variants(d).length, 0)} variants. The same data builds the components in Figma through the plugin.</p>
+<p class="note">A game HUD design system: ${set.core.size} core tokens, ${set.themes[0].tokens.size} theme tokens in ${set.themes.length} themes, ${COMPONENTS.length} components with ${COMPONENTS.reduce((n, d) => n + variants(d).length, 0)} variants. The same data builds the components in Figma through the Figma plugin, and in Penpot through the Penpot plugin: <a href="penpot-run/">replay of a recorded run in a local Penpot</a>.</p>
 <div id="sheet">${sheet}</div>
 <h2>Theme tokens</h2>
 <table><thead><tr><th>Token</th>${set.themes.map((t) => `<th>${t.name}</th>`).join("")}<th>Use</th></tr></thead><tbody>
