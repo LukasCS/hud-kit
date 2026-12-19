@@ -64,7 +64,8 @@ def code_checks() -> None:
     r = run(node, "scripts/build.mjs")
     check(r.returncode == 0 and "8 components, 32 variants" in r.stdout, "build", r.stdout.strip() or r.stderr[-500:])
     tests = sorted(glob.glob(str(ROOT / "test" / "*.test.mjs")))
-    r = run(node, "--test", *tests)
+    # TAP output ("# pass 50") on every Node version; Node 23 and newer print "ℹ pass 50" by default.
+    r = run(node, "--test", "--test-reporter=tap", *tests)
     counts = {k: int(v) for k, v in (line[2:].split() for line in r.stdout.splitlines() if line.startswith(("# pass", "# fail")))}
     check(r.returncode == 0 and counts.get("fail", 1) == 0, "tests",
           f"{counts.get('pass', 0)} pass, {counts.get('fail', '?')} fail (Figma plugin and Penpot plugin against their stand-ins)"

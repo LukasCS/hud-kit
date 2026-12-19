@@ -230,7 +230,11 @@ The scripts read and write UTF-8 everywhere, and find `npm`, `npx`, `node` and `
 ## Not run yet
 
 - The Figma plugin in the real Figma app: it needs a Figma account.
-- The Penpot run on Windows 11: it ran on Linux only. On Windows it needs Docker Desktop.
+- The Penpot run on Windows 11: it ran on Linux only. On Windows it needs Docker Desktop. Everything else
+  ran on Windows 11 on 2026-12-19 with Node.js 26.13.0: `python tools/see_it_run.py --no-penpot` passed
+  10 of 10 checks (type checks, build, 50 tests, both pages in Chromium) and `python tools/prove.py`
+  13 of 13 numbers. Both scripts now ask Node for TAP test output, because Node 23 and newer print the
+  test totals in another form.
 - The new CI step that runs Penpot on a GitHub runner (only when the workflow is started by hand):
   the repository has not been pushed with it yet.
 - `scripts/see_it_run.py` (the Docker check of the Figma side) on the machine that made the

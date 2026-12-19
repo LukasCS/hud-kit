@@ -60,7 +60,7 @@ def main() -> int:
     run(node, "scripts/build.mjs")
 
     def counts(files):
-        out = run(node, "--test", *files)
+        out = run(node, "--test", "--test-reporter=tap", *files)  # TAP totals ("# pass 50") on every Node version
         get = lambda k: int(re.search(rf"^# {k} (\d+)", out, re.M).group(1))
         return get("pass"), get("fail")
     tests = sorted(glob.glob(str(ROOT / "test" / "*.test.mjs")))
