@@ -112,6 +112,7 @@ main { max-width: 1160px; margin: 0 auto; padding: 0 16px 40px; }
 svg { max-width: 100%; height: auto; display: block; border-radius: 8px; }
 table { border-collapse: collapse; width: 100%; font-size: 13px; }
 td, th { text-align: left; padding: 6px 8px; border-bottom: 1px solid #222b38; vertical-align: middle; }
+@media (max-width: 640px) { table { display: block; overflow-x: auto; } }
 .sw { display: inline-block; width: 14px; height: 14px; border-radius: 3px; margin-right: 6px; vertical-align: -2px; border: 1px solid #ffffff33; }
 p.note { color: #8592a6; }
 a { color: var(--hud-accent); }
